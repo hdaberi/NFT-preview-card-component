@@ -8,4 +8,6 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react()],
+  // GitHub Pages serves the site from /<repo-name>/
+  base: '/NFT-preview-card-component/',
 })
