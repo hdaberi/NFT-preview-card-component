@@ -1,6 +1,6 @@
-const NFTCard = ({ nftCard, children }) => {
+const NFTCard = ({ children }) => {
     return (
-        <>{children}</>
+        <article>{children}</article>
     )
 }
 

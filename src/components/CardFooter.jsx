@@ -2,7 +2,13 @@ const CardFooter = ({ creator }) => {
     const { name, avatar } = creator;
 
     return (
-        <>CardFooter</>
+        <div>
+            <img src={avatar} alt={`Avatar of ${name}`} />
+            <p>
+                Creation of
+                <a href="#">{name}</a>
+            </p>
+        </div>
     )
 }
 
