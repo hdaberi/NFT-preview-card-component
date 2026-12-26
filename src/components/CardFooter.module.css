@@ -14,7 +14,7 @@
     }
 }
 
-p {
+.Creator {
     font-size: .95rem;
     color: var(--blue-500);
     font-weight: 400;
