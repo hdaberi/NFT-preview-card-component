@@ -1,11 +1,11 @@
-import styles from './CardFooter.module.css'
+import style from './CardFooter.module.css'
 const CardFooter = ({ creator }) => {
     const { name, avatar } = creator;
 
     return (
-        <div className={styles.CardFooter}>
+        <div className={style.CardFooter}>
             <img src={avatar} alt={`Avatar of ${name}`} />
-            <div className={styles.CardCreator}>
+            <div className={style.CardCreator}>
                 <p>
                     Creation of
                 </p>

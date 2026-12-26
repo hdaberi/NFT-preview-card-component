@@ -11,9 +11,9 @@
 }
 
 .CardDescription {
-    font-size: .9rem;
+
     color: var(--blue-500);
-    font-weight: 400;
+    font-weight: 300;
     line-height: 1.8;
 }
 
@@ -30,6 +30,7 @@
 
 .CardPrice{
     display: flex;
+    align-items: center;
     gap: .5rem;
     color: var(--cyan-400);
     font-weight: 600;
@@ -37,7 +38,9 @@
 
 .CardTime {
     display: flex;
+    align-items: center;
     gap: .5rem;
     color: var(--blue-500);
     font-weight: 400;
+
 }

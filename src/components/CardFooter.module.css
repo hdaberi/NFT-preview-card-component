@@ -1,7 +1,6 @@
 .CardFooter{
     display: flex;
     align-items: center;
-    margin-top: var(--card-padding);
     border-top: 1px solid var(--blue-800);
     gap:.5rem;
     margin-top: var(--margin-md);

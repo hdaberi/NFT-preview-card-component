@@ -25,7 +25,7 @@ img {
 }
 
 a {
-    display: block;
+    
     text-decoration: none;
     color: var(--white);
 }
@@ -44,4 +44,5 @@ main {
     justify-content: center;
     align-items: center;
     padding: 1rem;
+    min-height: 100vh;
 }
