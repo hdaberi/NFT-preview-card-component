@@ -5,9 +5,13 @@ const CardFooter = ({ creator }) => {
     return (
         <div className={styles.CardFooter}>
             <img src={avatar} alt={`Avatar of ${name}`} />
-            <p>
-                Creation of <a href="#">{name}</a>
-            </p>
+            <div className={styles.CardCreator}>
+                <p>
+                    Creation of
+                </p>
+                <a href="#">{name}</a>
+            </div>
+
         </div>
     )
 }

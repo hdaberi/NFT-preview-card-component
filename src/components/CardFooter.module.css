@@ -13,3 +13,13 @@
         border: 1px solid var(--white);
     }
 }
+.CardCreator{
+    display: flex;
+    gap:.25rem;
+    align-items: center;
+    font-size: .95rem;
+    p{
+        color: var(--blue-500);
+        font-weight: 400;
+    }
+}
