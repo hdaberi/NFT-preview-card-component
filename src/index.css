@@ -6,7 +6,7 @@
     --blue-800: hsl(215, 32%, 27%);
     --white: hsl(0, 0%, 100%);
     --border-radius: .75rem;
-    --card-padding: 1rem;
+    --card-padding: 1.25rem;
     --margin-md: .75rem;
     --outfit-font-family: "Outfit", sans-serif;
 }
