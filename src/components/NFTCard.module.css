@@ -1,0 +1,7 @@
+.NFTCard {
+    max-width: 21.875rem;
+    
+    background-color: var(--blue-900);
+    border-radius: var(--border-radius);
+    padding: var(--card-padding);
+}

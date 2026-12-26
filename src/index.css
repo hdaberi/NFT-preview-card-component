@@ -5,6 +5,9 @@
     --blue-900: hsl(216, 50%, 16%);
     --blue-800: hsl(215, 32%, 27%);
     --white: hsl(0, 0%, 100%);
+    --border-radius: .75rem;
+    --card-padding: 1rem;
+    --margin-md: .75rem;
     --outfit-font-family: "Outfit", sans-serif;
 }
 
@@ -16,6 +19,16 @@
     padding: 0;
 }
 
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    display: block;
+    text-decoration: none;
+    color: var(--white);
+}
 
 body {
     font-family: var(--outfit-font-family);
@@ -24,4 +37,11 @@ body {
     font-size: 1.125rem;
     font-style: normal;
     font-optical-sizing: auto;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
 }

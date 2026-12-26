@@ -1,14 +1,15 @@
-import iconClock from '/src/assets/images/icon-clock.svg'
-import iconEthereum from '/src/assets/images/icon-ethereum.svg'
+import iconClock from '../assets/images/icon-clock.svg'
+import iconEthereum from '../assets/images/icon-ethereum.svg'
+import style from './CardContent.module.css'
 
 const CardContent = ({ title, description, price, timeLeft }) => {
     return (
-        <div>
-            <h1><a href="#">{title}</a></h1>
-            <p>{description}</p>
-            <div>
-                <span><img src={iconEthereum} alt="Ethereum icon" /> {price.amount} {price.currency}</span>
-                <span><img src={iconClock} alt="Clock icon" /> {timeLeft}</span>
+        <div className={style.CardContent}>
+            <h1 className={style.CardTitle}><a href="#">{title}</a></h1>
+            <p className={style.CardDescription}>{description}</p>
+            <div className={style.CardDetails}>
+                <span className={style.CardPrice}><img src={iconEthereum} alt="" /> {price.amount} {price.currency}</span>
+                <span className={style.CardTime}><img src={iconClock} alt="" /> {timeLeft}</span>
             </div>
         </div>
     )

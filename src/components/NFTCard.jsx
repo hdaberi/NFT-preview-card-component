@@ -1,6 +1,7 @@
+import style from './NFTCard.module.css'
 const NFTCard = ({ children }) => {
     return (
-        <article>{children}</article>
+        <article className={style.NFTCard}>{children}</article>
     )
 }
 
