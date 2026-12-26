@@ -5,8 +5,7 @@ const CardFooter = ({ creator }) => {
         <div>
             <img src={avatar} alt={`Avatar of ${name}`} />
             <p>
-                Creation of
-                <a href="#">{name}</a>
+                Creation of <a href="#">{name}</a>
             </p>
         </div>
     )
