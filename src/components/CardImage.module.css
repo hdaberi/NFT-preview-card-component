@@ -8,21 +8,23 @@
     position: relative;
 }
 
-.ImageLink:hover::after,
-.ImageLink:focus-visible::after {
-    opacity: 1;
-}
-
 .ImageLink::after {
     content: "";
     position: absolute;
     inset: 0;
     opacity: 0;
     border-radius: var(--border-radius);
-    background-color: hsl(178 100% 50% / 0.5);
+    background-color: var(--cyan-overlay);
     transition: opacity 0.3s ease-in-out;
 
 }
+
+.ImageLink:hover::after,
+.ImageLink:focus-visible::after {
+    opacity: 1;
+}
+
+
 
 .IconView {
     position: absolute;
@@ -39,4 +41,12 @@
 .ImageLink:hover .IconView,
 .ImageLink:focus-visible .IconView {
     opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .IconView,
+    .ImageLink::after {
+        transition: none;
+    }
 }

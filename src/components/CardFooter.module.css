@@ -3,8 +3,8 @@
     align-items: center;
     border-top: 1px solid var(--blue-800);
     gap: .75rem;
-    margin-top: var(--margin-md);
-    padding-block: 1rem;
+    margin-block-start: var(--margin-md);
+    padding-block-start: 1rem;
 
     img {
         width: 2rem;
